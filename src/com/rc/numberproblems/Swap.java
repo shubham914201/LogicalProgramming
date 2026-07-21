@@ -10,4 +10,7 @@ public class Swap {
 		
 		System.out.println("After swaping: a"+":"+a+" b:"+b);
 	}
-}
+}  /* git checkout features/NumberProgram
+git add src/com/rc/practice
+git commit -m "Added practice programs"
+git push origin features/NumberProgram*/
